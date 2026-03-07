@@ -6,8 +6,8 @@
 ## 🚀 Featured Projects
 
 ### 📊 [Telco Customer Churn Analysis](Link-To-Your-Telco-Repo)
-An end-to-end analysis of customer retention using **Tableau**. 
-* **Key Skills**: KPI Tracking (Churn Rate, ARPU), Visual Storytelling, and Data Discovery.
+An end-to-end analysis of customer retention using **SQL Server** and **Tableau**. 
+* **Key Skills**: KPI Tracking (Churn Rate, ARPU, QRR), Visual Storytelling, and Data Discovery.
 * **Outcome**: Identified high-risk customer segments to drive retention strategies.
 
 ### 🧹 [SQL Data Cleaning: Customer Orders](Link-To-Your-SQL-Repo)
