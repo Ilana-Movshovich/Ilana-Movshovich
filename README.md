@@ -5,12 +5,12 @@
 
 ## 🚀 Featured Projects
 
-### 📊 [Telco Customer Churn Analysis](Link-To-Your-Telco-Repo)
+### 📊 [Telco Customer Churn Analysis](https://github.com/Ilana-Movshovich/Telco-Churn-Analysis)
 An end-to-end analysis of customer retention using **SQL Server** and **Tableau**. 
 * **`Key Skills`**: KPI Tracking (Churn Rate, ARPU, Net Change, Estimate MRR, Quarterly Revenue at Risk), Visual Storytelling, and Data Discovery.
 * **`Outcome`**: Identified high-risk customer segments to drive retention strategies.
 
-### 🧹 [SQL Data Cleaning: Customer Orders](Link-To-Your-SQL-Repo)
+### 🧹 [SQL Data Cleaning: Customer Orders](https://github.com/Ilana-Movshovich/SQL-Data-Cleaning-Customer-Orders)
 Advanced data transformation project using **BigQuery SQL**.
 * **`Key Skills`**: Data Normalization, String Manipulation and Deduplication.
 * **`Outcome`**: Transformed a "noisy" manual-entry dataset into a structured, analysis-ready source.
