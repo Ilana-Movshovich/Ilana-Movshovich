@@ -18,6 +18,6 @@ Advanced data transformation project using **BigQuery SQL**.
 ---
 
 ## 🛠️ Technical Toolbox
-* **`Databases`**: SQL Server (SSMS), Google BigQuery (Proficient in Joins, CTEs, Window Functions).
-* **`Visualization`**: Tableau (Dashboards, Interactive Filters).
-* **`Spreadsheets`**: Microsoft Excel (Data cleaning and pivot tables).
+* **`Databases`**: SQL Server (SSMS), Google BigQuery (Joins, CTEs, Window Functions).
+* **`Visualization`**: Tableau (Dashboards, Interactive Filters, calculated fields).
+* **`Spreadsheets`**: Microsoft Excel (pivot tables, VLOOKUP/XLOOKUP, INDEX/MATCH).
